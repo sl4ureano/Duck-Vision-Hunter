@@ -10,10 +10,8 @@ A ideia é rodar o jogo na TV, notebook ou monitor e usar a câmera para control
 
 ## Preview
 
-Coloque um print do jogo na raiz do projeto com o nome `preview.png`.
-
 ```md
-![Preview](preview.png)
+![Preview](print.gif)
 ```
 
 ## Tecnologias usadas
