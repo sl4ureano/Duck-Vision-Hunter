@@ -10,9 +10,7 @@ A ideia é rodar o jogo na TV, notebook ou monitor e usar a câmera para control
 
 ## Preview
 
-```md
 ![Preview](print.gif)
-```
 
 ## Tecnologias usadas
 
