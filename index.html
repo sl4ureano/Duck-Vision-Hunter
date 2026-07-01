@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<title>Duck Vision Hunter - Estável Reestruturado</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<canvas id="game"></canvas>
+<video id="cameraView" playsinline muted></video>
+<div class="ui">
+  <div class="top">
+    <div class="box">ROUND<br><span class="green" id="roundEl">1</span></div>
+    <div class="box">🦆 x <span id="duckLeftEl">1</span></div>
+  </div>
+  <div id="panel">
+    <button id="startBtn">START / REINICIAR</button>
+    <button id="camBtn">ATIVAR CÂMERA</button>
+    <button id="mouseBtn">USAR MOUSE</button>
+    <button id="soundBtn">SOM: LIGADO</button>
+    <div id="status">Mão esquerda mira. Mão direita: abra e feche para dar 1 tiro.</div>
+  </div>
+  <div class="bottom">
+    <div><div class="hudTitle">TIROS</div><div class="ammo" id="ammoEl">●●●</div></div>
+    <div><div class="hudTitle">PATOS</div><div class="duckMarks" id="hitTrackEl">○ ○ ○ ○ ○ ○ ○ ○ ○ ○</div></div>
+    <div><div class="hudTitle">PONTUAÇÃO</div><div class="score" id="scoreEl">000000</div></div>
+    <div class="help">🟢 <b>MÃO ESQUERDA</b> MIRA<br>🟠 <span class="orange">MÃO DIREITA</span> FECHA PARA ATIRAR<br>ESC - PAUSAR</div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

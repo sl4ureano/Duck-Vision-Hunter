@@ -1,0 +1,21 @@
+{
+  "name": "duck-vision-hunter",
+  "version": "1.0.0",
+  "description": "Jogo estilo Duck Hunt com mira por visão computacional usando HTML, CSS, JavaScript, Canvas e MediaPipe Hands.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "duck-hunt",
+    "game",
+    "canvas",
+    "mediapipe",
+    "computer-vision",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT"
+}
